@@ -1196,6 +1196,34 @@
             },
             "slug": "kaitube",
             "screenshots": []
+        },
+        {
+            "name": "BStore Client",
+            "description": "BStore Client.zip | Online WebApp.",
+            "icon": "https://x0team2.github.io/default.png",
+            "website": "https://x0.rf.gd/",
+            "download": {
+                "url": "https://affenull2345.gitlab.io/store-client/store.zip",
+                "version": "1.0.0"
+            },
+            "type": "packaged",
+            "license": "Unknown",
+            "author": [
+                "X0 TEAM"
+            ],
+            "maintainer": [
+                "X0"
+            ],
+            "has_ads": false,
+            "has_tracking": false,
+            "meta": {
+                "tags": "mods",
+                "categories": [
+                    "mods"
+                ]
+            },
+            "slug": "bstore-client",
+            "screenshots": []
         }
     ]
 }
